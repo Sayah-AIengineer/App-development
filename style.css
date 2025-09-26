@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    font-family: Roboto, Arial, Helvetica, sans-serif;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url(f77eb921-f132-40ac-aea3-d7d4c7fd497b.jpeg);
+    
+}
+.cont{
+    background: transparent;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 40px 30px 50px;
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    height: 450px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s;
+}
+
+.cont:hover{
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 30px 30px 10px 3px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(4px);
+
+}
+.inner-cont{
+   display:flex;
+   flex-direction: column;
+   align-items: center;
+   gap: 15px;
+   padding: 5px;
+}
+.inner-cont h1, h2{
+    color: white;
+}
+.semi-cont{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+  width: 300px;
+}
+.semi-cont input{
+    width: 100%;
+    height: 30px;
+    padding: 8px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    background: whitesmoke;
+    transition: 0.2s ease-in;
+    
+}
+.semi-cont input:hover{
+    height: 38px;
+}
+.semi-cont .btn{
+    display: flex;
+    margin-top: 10px;
+    justify-content: space-between;
+    border: none;
+    outline: none;
+    box-shadow: none;
+    height: 24px;
+}
+
+.btn .btn1{
+    width: 43%;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    box-shadow: none;
+    transition: 0.1s ease;
+}
+.btn .btn1:active{
+    background-color: rgb(207, 201, 203);
+}
+.btn .btn2{
+    width: 54%;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+}
+.btn .btn2:active{
+    background-color: rgb(207, 201, 203);
+}
